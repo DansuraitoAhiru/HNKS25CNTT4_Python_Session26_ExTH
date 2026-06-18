@@ -51,7 +51,7 @@ class InternEmployee(Employee):
         return self.allowance
     
 
-def display_employee(employees):
+def display_employees(employees):
     if not employees:
         print("Danh sách hiện chưa có nhân viên nào")
         return
@@ -61,7 +61,7 @@ def display_employee(employees):
         employee.display_info()
 
 
-def display_salary(employees):
+def display_salaries(employees):
     if not employees:
         print("Danh sách hiện chưa có nhân viên nào")
         return
@@ -89,10 +89,10 @@ Chọn chức năng (1-3): ''').strip()
         
         match choice:
             case "1":
-                display_employee(employees)
+                display_employees(employees)
 
             case "2":
-                display_salary(employees)
+                display_salaries(employees)
 
             case "3":
                 print("Cảm ơn bạn đã sử dụng Employee Salary Manager!")
